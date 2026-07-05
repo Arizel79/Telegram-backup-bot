@@ -1,0 +1,18 @@
+[project]
+name = "Telegram-backup-bot"
+version = "0.1.0"
+description = "Send files to a Telegram chat, optionally on a schedule. Can be used to back up files"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiogram>=3.29.1",
+    "humanfriendly>=10.0",
+    "loguru>=0.7.3",
+    "python-dotenv>=1.2.2",
+    "pytimeparse2>=1.7.1",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.5.1",
+]
